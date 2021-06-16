@@ -1,6 +1,9 @@
 Welcome to the project_uas wiki!
 • Pekan 1 : Membuat Low Fidelity Prototype
+![](https://github.com/amelia174/project_uas/blob/master/0001.jpg)
 • Pekan 2 : Membuat halaman login, registrasi dan menerapkan navigasi pada halaman tersebut
+![](https://github.com/amelia174/project_uas/blob/master/P2-a%20(2).png)
+
 • Pekan 3 : Melakukan layouting pada halaman login, registrasi
 • Pekan 4 : Membuat halaman home, barang dan menerapkan navigasi pada halaman tersebut
 • Pekan 5 : Melakukan layouting pada home dan barang
@@ -8,4 +11,3 @@ Welcome to the project_uas wiki!
 • Pekan 7 : Melakukan autentikasi pada registrasi dan login
 
 
-![](https://github.com/amelia174/project_uas/blob/master/0001.jpg)
