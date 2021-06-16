@@ -2,3 +2,4 @@
 ![](https://github.com/amelia174/project_uas/blob/master/P3-a.png)
 ![](https://github.com/amelia174/project_uas/blob/master/P3-b.png)
 ![](https://github.com/amelia174/project_uas/blob/master/P3-c.png)
+![](https://github.com/amelia174/project_uas/blob/master/P3-d.png)
