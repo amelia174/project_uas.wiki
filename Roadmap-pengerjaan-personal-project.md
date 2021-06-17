@@ -21,8 +21,12 @@ Welcome to the project_uas wiki!
 ![P4-d](https://user-images.githubusercontent.com/77187341/122337233-3e145380-cf68-11eb-9abc-1e01640e7cad.png)
 ![P4-e](https://user-images.githubusercontent.com/77187341/122337238-41a7da80-cf68-11eb-9c45-5d74082708cb.png)
 
-
 • Pekan 5 : Melakukan layouting pada home dan barang
+![Pekan5](https://user-images.githubusercontent.com/77187341/122451449-5d47cb00-cfd2-11eb-8c7e-bedf38e83314.png)
+![Pekan5-a](https://user-images.githubusercontent.com/77187341/122451464-6042bb80-cfd2-11eb-894b-9401fbd6d57f.png)
+![Pekan5-b](https://user-images.githubusercontent.com/77187341/122451470-6173e880-cfd2-11eb-9b7c-cc0050387fae.png)
+![Pekan5-c](https://user-images.githubusercontent.com/77187341/122451473-620c7f00-cfd2-11eb-9e5b-113b9460a106.png)
+
 • Pekan 6 : Membuat search dan mengkoneksikan project dengan data
 • Pekan 7 : Melakukan autentikasi pada registrasi dan login
 
