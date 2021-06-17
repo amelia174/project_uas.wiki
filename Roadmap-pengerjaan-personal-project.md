@@ -8,8 +8,12 @@ Welcome to the project_uas wiki!
 ![P2-c (2)](https://user-images.githubusercontent.com/77187341/122336156-977b8300-cf66-11eb-881f-6f105ba2e11c.png)
 
 • Pekan 3 : Melakukan layouting pada halaman login, registrasi
-![](https://github.com/amelia174/project_uas/blob/master/P3-a.png)
-![](https://github.com/amelia174/project_uas/blob/master/P3-bb.png)
+![P3-a](https://user-images.githubusercontent.com/77187341/122336594-4ddf6800-cf67-11eb-923a-9090cd178800.png)
+![P3-bb](https://user-images.githubusercontent.com/77187341/122336606-4fa92b80-cf67-11eb-8191-fecca785e427.png)
+![P3-c](https://user-images.githubusercontent.com/77187341/122336607-50da5880-cf67-11eb-9d19-085d090225ed.png)
+![P3-df](https://user-images.githubusercontent.com/77187341/122336609-5172ef00-cf67-11eb-8074-16601f492139.png)
+
+
 • Pekan 4 : Membuat halaman home, barang dan menerapkan navigasi pada halaman tersebut
 ![P4-a](https://user-images.githubusercontent.com/77187341/122337223-3bb1f980-cf68-11eb-9e08-aca8d6b7d79d.png)
 ![P4-bb](https://user-images.githubusercontent.com/77187341/122337227-3d7bbd00-cf68-11eb-8d9e-e93898149582.png)
